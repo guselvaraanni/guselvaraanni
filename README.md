@@ -1,111 +1,52 @@
 # Selva Raanni GU
 
-**Java Backend Developer · Software Engineer at PiLabz · Spring Boot · REST APIs · PostgreSQL · JPA/Hibernate**
+**Python Backend Developer | REST APIs | Django | Flask | PostgreSQL | Background Processing**
 
----
+I’m a backend software engineer focused on building and maintaining REST APIs, database-backed services, and background-processing workflows. My experience includes layered backend architecture, API validation and exception handling, PostgreSQL schema design, service-to-service workflows, real-time progress updates with Server-Sent Events (SSE), and automated testing.
 
-## About Me
+## Technical Skills
 
-Java Backend Developer with hands-on experience building REST APIs, microservices, and real-time backend systems, with professional software engineering experience at **PiLabz Electro Mechanical Systems** (associated with Zoho Corporation).
+- **Languages & Frameworks:** Python, Django, Flask, REST APIs
+- **Databases & ORMs:** PostgreSQL, MySQL, SQLAlchemy
+- **Concurrency & Performance:** Threading, Multiprocessing, Python RQ, Background Task Processing, Rate Limiting, Request Queuing, Performance Optimization, SSE
+- **Core Concepts:** Data Structures, Time Complexity Analysis, Problem Solving
+- **Tools & Testing:** Git, GitHub Actions, Postman, Pytest
 
-I build backend applications with **Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, and PostgreSQL**, focused on clean layered architecture, concurrency, and reliable failure handling.
+## Professional Experience
 
-**Highlights**
+### Software Engineer — PiLabz Electro Mechanical Systems
+*October 2024 – Present*
 
-- Software Engineer at PiLabz, building REST APIs, API gateway routing, and report-generation services across microservices
-- Developed 30+ REST APIs in a layered architecture (controller, service, data access) with request validation and centralized exception handling
-- Designed PostgreSQL schemas with one-to-many relationships, foreign keys, and cascading deletes
-- Reduced simulation API latency from 200s to 80s by offloading heavy work to a Redis-backed background worker pool
-- Implemented real-time status updates with Server-Sent Events, replacing repeated client-side HTTP polling
-- Built Java projects demonstrating concurrency, retry handling, JPA relationships, Streams, Lambda expressions, and exception handling
-- B.Tech in Information Technology, PSNA College of Engineering | CGPA: 9.0
-- 1st Prize, National Research Paper Presentation, IIT Madras Research Park (Apr 2023)
+- Built and maintained **30+ production REST API endpoints** in a layered architecture, serving **70+ active users** and contributing to a **30% reduction in bug-resolution time**.
+- Designed PostgreSQL schemas with one-to-many relationships, foreign keys, and cascading deletes for project data and generated records.
+- Implemented API gateway routing to direct client requests to the appropriate microservices and monitor service health.
+- Built a report-generation service that aggregates data from multiple microservices and exposes job status through polling APIs.
+- Implemented real-time progress updates using **Server-Sent Events (SSE)**, replacing client-side polling for background-worker status.
+- Integrated **AWS S3** for file upload and retrieval, organizing storage paths by organization, user, and project.
+- Added audit and process logging for user actions, background jobs, and failures to support troubleshooting across services.
+- Authored automated unit and integration tests with **80%+ coverage** across API endpoints, validation, and edge cases.
 
----
+### Research Intern — IIT Madras Research Park
+*January 2024 – April 2024*
 
-## Experience
-
-### Software Engineer: PiLabz Electro Mechanical Systems
-*Associated with Zoho Corporation* · Tenkasi, Tamil Nadu · Jun 2025 – Present
-*(Software Engineer Intern: Oct 2024 – May 2025)*
-
-- Developed 30+ REST APIs in a layered architecture with request validation and centralized exception handling
-- Designed PostgreSQL schemas with one-to-many relationships, foreign keys, and cascading deletes to manage project data and generated records
-- Implemented API gateway routing to direct client requests to the appropriate microservices and monitor service health
-- Built a report-generation service that collects data from multiple microservices and exposes job status through polling APIs
-- Implemented real-time status updates using Server-Sent Events, replacing repeated client-side polling
-- Designed file-storage paths organized by organization, user, and project to separate uploads, outputs, and reports
-- Added audit and process logging for user actions, background jobs, and failures to trace issues across services
-
-### Software Engineer Intern: IIT Madras Research Park
-Chennai, Tamil Nadu · Jan 2024 – Apr 2024
-
-- Designed MongoDB collections and document schemas to store and organize project data
-- Built 7 REST APIs for create, read, update, and delete operations on project records used by internal applications
-
----
-
-## Java Backend Projects
-
-### [PulseCheck: API & Service Health Monitor](YOUR_REPO_LINK_HERE)
-
-**Java · Spring Boot · Spring MVC · Spring Data JPA · Hibernate · PostgreSQL**
-
-- Built REST APIs to register backend services and track availability, response time, and incident history
-- Implemented concurrent health checks using Java multithreading and computed availability and failure metrics with Streams
-
-### [PricePulse: Product Price Drop Tracker](YOUR_REPO_LINK_HERE)
-
-**Java · Spring Boot · Spring Data JPA · Hibernate · PostgreSQL**
-
-- Built REST APIs for products, price history, and target prices using JPA relationships and validation
-- Implemented price-drop detection and price-history analysis using Streams and Lambda expressions
-
-### [RetryGuard: Smart API Retry & Failure Tracker](YOUR_REPO_LINK_HERE)
-
-**Java · Spring Boot · Spring Data JPA · Hibernate · PostgreSQL**
-
-- Built a retry system for transient API failures with configurable retries and exponential backoff
-- Tracked retry attempts, failures, and successful recoveries using Java exception handling and Streams
-
----
-
-## Tech Stack
-
-**Languages**
-Java, SQL
-
-**Core Java**
-OOP, Collections, Generics, Streams, Multithreading, Lambda Expressions, Exception Handling
-
-**Backend & Frameworks**
-Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, RBAC, Concurrency
-
-**Databases**
-PostgreSQL, MySQL, MongoDB
-
-**Architecture**
-MVC, Layered Architecture, Microservices, API Gateway
-
-**Real-Time & Infrastructure**
-Server-Sent Events (SSE), Redis, AWS S3
-
-**Tools**
-Git, Postman
-
----
+- Designed MongoDB collections and document schemas to store and organize project data.
+- Built **7 REST APIs** for creating, reading, updating, and deleting project records.
 
 ## Education
 
-**B.Tech in Information Technology**
-PSNA College of Engineering and Technology
-2021 – 2025 | Dindigul, India | CGPA: 9.0 / 10.0
+**B.Tech in Information Technology**  
+PSNA College of Engineering and Technology | 2021–2025  
+CGPA: **9.0/10**
 
----
+## Achievement
+
+- Won **1st Prize** at IIT Madras Research Park’s *Mechanica 2023* for a national research paper presentation on **Game-based Audio Metering**.
 
 ## Connect
 
-- **Email:** guselvaraanni24@gmail.com
-- **LinkedIn:** linkedin.com/in/selva-raanni-gu-a0604a238
-- **LeetCode:** leetcode.com/guselvaraanni
-- **Portfolio:** https://selvaraanni-portfolio.vercel.app/
+- **GitHub:** [guselvaraanni](https://github.com/guselvaraanni)
+- **LeetCode:** [guselvaraanni](https://leetcode.com/u/guselvaraanni/)
+
+---
+
+*I focus on building maintainable backend services with clear API contracts, reliable data handling, and practical testing.*
